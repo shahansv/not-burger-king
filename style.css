@@ -1,0 +1,237 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #fcf1d4;
+}
+
+nav {
+    background-color: #ff6f00;
+    height: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav img {
+    height: 55px;
+}
+
+nav div {
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #fff8e1;
+    font-weight: 800;
+    margin: 12px;
+}
+
+#marqdiv {
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #ff6f00;
+    font-weight: 800;
+}
+
+#main {
+    height: 700px;
+    margin: 20px;
+    background-color: #fff;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#hero-image img {
+    width: 550px;
+    padding: 100px;
+}
+
+#hero {
+    padding: 35px;
+    width: 50%;
+}
+
+#hero h1 {
+    color: #ff6f00;
+    font-weight: 800;
+    font-size: 45px;
+}
+
+#hero p {
+    font-size: 19px;
+    margin-top: 15px;
+}
+
+#hero button {
+    padding: 15px;
+    background-color: #ff6f00;
+    color: #fff8e1;
+    border: none;
+    border-radius: 25px;
+    font-weight: 800;
+    position: relative;
+    top: 30px;
+    left: 150px;
+    cursor: pointer;
+}
+
+#about {
+    margin: 20px;
+    padding: 35px;
+    background-color: #fff;
+    border-radius: 20px;
+}
+
+#about h2 {
+    color: #ff6f00;
+    font-weight: 800;
+}
+
+#story {
+    background-color: #fff4e1;
+    padding: 10px;
+    border-radius: 20px;
+    margin: 20px;
+}
+
+#story p {
+    margin: 10px;
+    padding: 10px;
+    font-size: 17px;
+}
+
+#benefits {
+    margin: 20px;
+    padding: 35px;
+    background-color: #fff;
+    border-radius: 20px;
+}
+
+#benefits>h2 {
+    color: #ff6f00;
+    font-weight: 800;
+}
+
+#benefits-boxes {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+#benefits-boxes .boxes {
+    background-color: #fff4e1;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 20px;
+    height: 120px;
+    width: 350px;
+    margin-top: 30px;
+}
+
+.boxes h2 {
+    font-weight: 800;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+#ingredients {
+    margin: 20px;
+    padding: 35px;
+    background-color: #fff;
+    border-radius: 20px;
+}
+
+#ingredients h2 {
+    color: #ff6f00;
+    font-weight: 800;
+    margin: 10px;
+}
+
+#ingredients p {
+    margin: 20px;
+}
+
+table {
+    background-color: #fffaf0;
+    border-radius: 5px;
+    margin: 20px;
+}
+
+table,
+th,
+td {
+    border: 1px solid #f0c674;
+}
+
+th,
+td {
+    border-radius: 3px;
+    padding: 10px;
+    width: 300px;
+}
+
+th {
+    background-color: #ffeb99;
+}
+
+#offer {
+    margin: 20px;
+    padding: 35px;
+    background-color: #fff;
+    border-radius: 20px;
+}
+
+#offer h2 {
+    color: #ff6f00;
+    font-weight: 800;
+    margin: 10px;
+}
+
+#offer ul,
+p {
+    margin: 20px;
+}
+
+#offer span {
+    font-weight: 800;
+}
+
+#faq {
+    margin: 20px;
+    padding: 35px;
+    background-color: #fff;
+    border-radius: 20px;
+}
+
+#faq h2 {
+    color: #ff6f00;
+    font-weight: 800;
+    margin: 10px;
+}
+
+#faq span {
+    font-weight: 800;
+}
+
+#footer {
+    height: 80px;
+    background-color: #ff6f00;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#footer p {
+    color: #fcf1d4;
+    font: size 100px;
+    font-weight: 800;
+}
