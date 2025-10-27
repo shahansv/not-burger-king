@@ -2,6 +2,7 @@
     margin: 0;
     padding: 0;
     font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
 }
 
 body {
@@ -10,26 +11,35 @@ body {
 
 nav {
     background-color: #ff6f00;
-    height: 60px;
+    min-height: 60px;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-wrap: wrap;
+    padding: 10px 0;
 }
 
 nav img {
     height: 55px;
 }
 
-nav div {
+nav > div:first-child {
     margin-left: 30px;
+}
+
+nav > div:last-child {
     margin-right: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
 }
 
 nav a {
     text-decoration: none;
     color: #fff8e1;
     font-weight: 800;
-    margin: 12px;
+    margin: 8px 12px;
+    white-space: nowrap;
 }
 
 #marqdiv {
@@ -39,50 +49,63 @@ nav a {
     text-decoration: none;
     color: #ff6f00;
     font-weight: 800;
+    overflow: hidden;
 }
 
 #main {
-    height: 700px;
+    min-height: 400px;
     margin: 20px;
     background-color: #fff;
     border-radius: 20px;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+#hero-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+    min-width: 280px;
 }
 
 #hero-image img {
-    width: 550px;
-    padding: 100px;
+    width: 100%;
+    max-width: 550px;
+    height: auto;
+    padding: 20px;
 }
 
 #hero {
     padding: 35px;
-    width: 50%;
+    flex: 1;
+    min-width: 280px;
 }
 
 #hero h1 {
     color: #ff6f00;
     font-weight: 800;
-    font-size: 45px;
+    font-size: clamp(28px, 5vw, 45px);
 }
 
 #hero p {
-    font-size: 19px;
+    font-size: clamp(16px, 2vw, 19px);
     margin-top: 15px;
 }
 
 #hero button {
-    padding: 15px;
+    padding: 15px 30px;
     background-color: #ff6f00;
     color: #fff8e1;
     border: none;
     border-radius: 25px;
     font-weight: 800;
-    position: relative;
-    top: 30px;
-    left: 150px;
+    margin-top: 30px;
     cursor: pointer;
+    font-size: 16px;
 }
 
 #about {
@@ -95,19 +118,20 @@ nav a {
 #about h2 {
     color: #ff6f00;
     font-weight: 800;
+    font-size: clamp(24px, 4vw, 32px);
 }
 
 #story {
     background-color: #fff4e1;
     padding: 10px;
     border-radius: 20px;
-    margin: 20px;
+    margin: 20px 0;
 }
 
 #story p {
     margin: 10px;
     padding: 10px;
-    font-size: 17px;
+    font-size: clamp(15px, 2vw, 17px);
 }
 
 #benefits {
@@ -117,23 +141,27 @@ nav a {
     border-radius: 20px;
 }
 
-#benefits>h2 {
+#benefits > h2 {
     color: #ff6f00;
     font-weight: 800;
+    font-size: clamp(24px, 4vw, 32px);
 }
 
 #benefits-boxes {
     display: flex;
     justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 20px;
 }
 
 #benefits-boxes .boxes {
     background-color: #fff4e1;
     padding: 20px;
-    margin: 10px;
     border-radius: 20px;
-    height: 120px;
-    width: 350px;
+    min-height: 120px;
+    flex: 1;
+    min-width: 250px;
+    max-width: 350px;
     margin-top: 30px;
 }
 
@@ -141,6 +169,11 @@ nav a {
     font-weight: 800;
     margin-top: 10px;
     margin-bottom: 20px;
+    font-size: clamp(20px, 3vw, 24px);
+}
+
+.boxes p {
+    font-size: clamp(14px, 2vw, 16px);
 }
 
 #ingredients {
@@ -154,16 +187,29 @@ nav a {
     color: #ff6f00;
     font-weight: 800;
     margin: 10px;
+    font-size: clamp(24px, 4vw, 32px);
 }
 
 #ingredients p {
-    margin: 20px;
+    margin: 20px 10px;
+    font-size: clamp(15px, 2vw, 17px);
 }
 
 table {
     background-color: #fffaf0;
     border-radius: 5px;
-    margin: 20px;
+    margin: 20px auto;
+    width: 100%;
+    max-width: 800px;
+    border-collapse: collapse;
+    overflow-x: auto;
+    display: block;
+}
+
+table thead {
+    display: table;
+    width: 100%;
+    table-layout: fixed;
 }
 
 table,
@@ -176,11 +222,13 @@ th,
 td {
     border-radius: 3px;
     padding: 10px;
-    width: 300px;
+    text-align: left;
+    font-size: clamp(14px, 2vw, 16px);
 }
 
 th {
     background-color: #ffeb99;
+    font-weight: 800;
 }
 
 #offer {
@@ -194,11 +242,13 @@ th {
     color: #ff6f00;
     font-weight: 800;
     margin: 10px;
+    font-size: clamp(24px, 4vw, 32px);
 }
 
 #offer ul,
-p {
-    margin: 20px;
+#offer p {
+    margin: 20px 10px;
+    font-size: clamp(15px, 2vw, 17px);
 }
 
 #offer span {
@@ -216,6 +266,12 @@ p {
     color: #ff6f00;
     font-weight: 800;
     margin: 10px;
+    font-size: clamp(24px, 4vw, 32px);
+}
+
+#faq p {
+    margin: 15px 10px;
+    font-size: clamp(15px, 2vw, 17px);
 }
 
 #faq span {
@@ -223,15 +279,101 @@ p {
 }
 
 #footer {
-    height: 80px;
+    min-height: 80px;
     background-color: #ff6f00;
     display: flex;
     justify-content: center;
     align-items: center;
+    padding: 20px;
 }
 
 #footer p {
     color: #fcf1d4;
-    font: size 100px;
+    font-size: clamp(14px, 2vw, 16px);
     font-weight: 800;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    nav > div:first-child {
+        margin-left: 15px;
+    }
+    
+    nav > div:last-child {
+        margin: 10px 15px;
+        width: 100%;
+        justify-content: flex-start;
+    }
+    
+    nav a {
+        margin: 5px 10px;
+    }
+    
+    #main {
+        margin: 10px;
+        padding: 15px;
+    }
+    
+    #hero {
+        padding: 20px;
+        width: 100%;
+    }
+    
+    #hero button {
+        width: 100%;
+        max-width: 300px;
+    }
+    
+    #hero-image img {
+        max-width: 100%;
+        padding: 20px 10px;
+    }
+    
+    #about,
+    #benefits,
+    #ingredients,
+    #offer,
+    #faq {
+        margin: 10px;
+        padding: 20px;
+    }
+    
+    #story {
+        margin: 15px 0;
+    }
+    
+    #benefits-boxes .boxes {
+        width: 100%;
+        max-width: 100%;
+    }
+    
+    table {
+        margin: 10px 0;
+        font-size: 14px;
+    }
+    
+    th,
+    td {
+        padding: 8px;
+    }
+}
+
+@media (max-width: 480px) {
+    nav img {
+        height: 45px;
+    }
+    
+    #marqdiv {
+        font-size: 12px;
+    }
+    
+    #hero button {
+        padding: 12px 20px;
+        font-size: 14px;
+    }
 }
